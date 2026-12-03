@@ -60,11 +60,18 @@ def eval_recall_at_k(label, score, k=None):
     float
         Recall score for top-k predictions
 
+    Raises
+    ------
+    ValueError
+        If label and score are empty or have different lengths, if label
+        contains no positive instances, or if k is not an integer in
+        [1, N].
+
     Notes
     -----
     Processing Steps:
 
-    - Determine k value (if not provided)
+    - Validate inputs and determine k value (if not provided)
     - Get top-k scoring instances
     - Calculate recall as (true positives) / (total positives)
 
@@ -74,10 +81,25 @@ def eval_recall_at_k(label, score, k=None):
     - Efficient top-k computation
     - Normalized metric
     """
+    if label.numel() == 0:
+        raise ValueError("label and score must not be empty.")
+    if label.numel() != score.numel():
+        raise ValueError(
+            "label and score must have the same length, got {} and {}.".format(
+                label.numel(), score.numel()))
+    num_positives = int(label.sum().item())
+    if num_positives == 0:
+        raise ValueError(
+            "label must contain at least one positive instance to compute recall.")
     if k is None:
-        k = sum(label)
-    recall_at_k = sum(label[score.topk(k).indices]) / sum(label)
-    return recall_at_k
+        k = num_positives
+    if not isinstance(k, int) or isinstance(k, bool) \
+            or k < 1 or k > score.numel():
+        raise ValueError(
+            "k must be an integer in [1, {}], got {!r}.".format(
+                score.numel(), k))
+    hits = int(label[score.topk(k).indices].sum().item())
+    return hits / num_positives
 
 
 def eval_precision_at_k(label, score, k=None):
@@ -99,11 +121,19 @@ def eval_precision_at_k(label, score, k=None):
     float
         Precision score for top-k predictions
 
+    Raises
+    ------
+    ValueError
+        If label and score are empty or have different lengths, or if k is
+        not an integer in [1, N]. In particular, a default k derived from
+        labels with no positive instances is rejected instead of producing
+        a NaN result.
+
     Notes
     -----
     Processing Steps:
 
-    - Determine k value (if not provided)
+    - Validate inputs and determine k value (if not provided)
     - Get top-k scoring instances
     - Calculate precision as (true positives) / k
 
@@ -113,10 +143,21 @@ def eval_precision_at_k(label, score, k=None):
     - Efficient top-k computation
     - Normalized metric
     """
+    if label.numel() == 0:
+        raise ValueError("label and score must not be empty.")
+    if label.numel() != score.numel():
+        raise ValueError(
+            "label and score must have the same length, got {} and {}.".format(
+                label.numel(), score.numel()))
     if k is None:
-        k = sum(label)
-    precision_at_k = sum(label[score.topk(k).indices]) / k
-    return precision_at_k
+        k = int(label.sum().item())
+    if not isinstance(k, int) or isinstance(k, bool) \
+            or k < 1 or k > score.numel():
+        raise ValueError(
+            "k must be an integer in [1, {}], got {!r}.".format(
+                score.numel(), k))
+    hits = int(label[score.topk(k).indices].sum().item())
+    return hits / k
 
 
 def eval_average_precision(label, score):
