@@ -30,7 +30,7 @@ class FacebookDataset(InMemoryDataset):
         Function/transform that takes in a Data object and returns a transformed
         version. Default: None
     pre_transform : callable, optional
-        Function/transform to be applied to the data object before saving.
+        Function/transform that is to be applied to the data object before saving.
         Default: None
     pre_filter : callable, optional
         Function that takes in a Data object and returns a boolean value,
@@ -85,7 +85,7 @@ class FacebookDataset(InMemoryDataset):
         Returns
         -------
         list[str]
-            List of processed file names
+            List of processed data file names
 
         Notes
         -----
@@ -134,6 +134,9 @@ class FacebookDataset(InMemoryDataset):
         - Processes metadata into features
         - Optionally converts features to one-hot encoding
         - Aggregates data from all universities for consistent encoding
+        - Sibling-school files are resolved relative to the folder that
+          contains all FB_* school directories (the parent of this
+          dataset's root), not the current working directory
         """
         assert filename in ('FB_Penn94', 'FB_Amherst41', 'FB_Cornell5', 'FB_Johns Hopkins55',
                             'FB_Caltech36', 'FB_Brown11', 'FB_Yale4', 'FB_Texas80',
@@ -151,12 +154,18 @@ class FacebookDataset(InMemoryDataset):
         if one_hot is True:
             from sklearn.preprocessing import label_binarize
             
+            # data_dir points to <data_root>/<school>/raw/<school>.mat, so the
+            # folder holding all FB_* school directories is its grandparent's
+            # parent. Deriving the sibling-school paths from data_dir (instead
+            # of the current working directory) keeps the loader usable from
+            # any cwd and for absolute roots outside the repository.
+            data_root = osp.dirname(osp.dirname(osp.dirname(data_dir)))
             x_all = np.empty((0, 6))
             for f in ('FB_Penn94', 'FB_Amherst41', 'FB_Cornell5', 'FB_Johns Hopkins55',
                                 'FB_Caltech36', 'FB_Brown11', 'FB_Yale4', 'FB_Texas80',
                                 'FB_Bingham82', 'FB_Duke14', 'FB_Princeton12', 'FB_WashU32',
                                 'FB_Brandeis99', 'FB_Carnegie49'):
-                path_f = osp.join(os.getcwd()+'/data/{}/raw'.format(f), '{}.mat'.format(f[3:]))
+                path_f = osp.join(data_root, f, 'raw', '{}.mat'.format(f[3:]))
                 mat_f = sio.loadmat(path_f)
                 metadata_f = mat_f['local_info'].astype(np.int64)
                 x_f = np.hstack(
@@ -172,7 +181,6 @@ class FacebookDataset(InMemoryDataset):
                 feat_onehot = label_binarize(feat_col, classes=np.unique(x_all[:, col]))
                 x_t = np.hstack((x_t, feat_onehot))
             x = x_t
-            print(x.shape)
             
         x = torch.tensor(x, dtype=torch.float)
         edge_index = torch.tensor(np.array(A.nonzero()), dtype=torch.long)
@@ -193,7 +201,7 @@ class FacebookDataset(InMemoryDataset):
             * User metadata
             * User attributes
 
-        - Convert to PyTorch format:
+        - Convert to PyG format:
 
             * Edge indices from adjacency
             * One-hot features from metadata
