@@ -27,6 +27,8 @@ logits, labels = model.predict(target_data)
 * **Seamlessly integrated data processing with PyG, ensuring full compatibility with PyG data structures.**
 
 ## :loudspeaker: What's New?
+**[12/2026]**. We have added support for four graph domain adaptation models.
+- 4 recent models including `Dft` , `DiffGDA` , `GraphInflu` and `GraphRTA` are supported.
 
 **[11/2026]**. We have added source-code support for five graph domain adaptation models.
 - 5 recent models including `ADAlign` , `ImGDA` , `SAGA` , `UAGA` and `PALA` are supported.
@@ -152,7 +154,10 @@ In addition to the easy application of existing GDA models, PyGDA makes it simpl
 | 27     | [Dual Prototype-Enhanced Contrastive Framework for Class-Imbalanced Graph Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/455b24e256981fb97f7a650993c35c98-Abstract-Conference.html) | ImGDA | NeurIPS 2025 |
 | 28     | [Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation](https://openreview.net/forum?id=E22I6z7qFy) | ADAlign | ICLR 2026 |
 | 29     | [SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation](https://openreview.net/forum?id=hC9Ny8iMLi) | SAGA | ICLR 2026 |
-
+| 30 | [Grasp the Key Takeaways from Source Domain for Few Shot Graph Domain Adaptation](https://dl.acm.org/doi/10.1145/3696410.3714743) | GraphInflu | WWW 2025 |
+| 31 | [Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d3525bc60ba1adc72336c0392d3d902-Abstract-Conference.html) | GraphRTA | NeurIPS 2025 |
+| 32 | [Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation](https://openreview.net/forum?id=2v7k6Lv4ZU) | DiffGDA | ICLR 2026 |
+| 33 | [Enhancing Node-Level Graph Domain Adaptation by Alleviating Local Dependency](https://dl.acm.org/doi/10.1145/3770854.3780221) | DFT | KDD 2026 |
 ## Cite
 
 If you compare with, build on, or use aspects of PyGDA, please consider citing "[Revisiting, Benchmarking and Understanding Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2407.11052)":
