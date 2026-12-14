@@ -28,6 +28,10 @@ from .imgda import ImGDA
 from .pala import PALA
 from .saga import SAGA
 from .uaga import UAGA
+from .diffgda import DiffGDA
+from .graphrta import GraphRTA
+from .dft import DFT
+from .graphinflu import GraphInflu
 
 __all__ = [
     "BaseGDA",
@@ -60,4 +64,8 @@ __all__ = [
     "PALA",
     "SAGA",
     "UAGA",
+    "DiffGDA",
+    "GraphRTA",
+    "DFT",
+    "GraphInflu",
 ]
