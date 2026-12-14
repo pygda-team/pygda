@@ -29,6 +29,10 @@ from .imgda_base import ImGDABase
 from .pala_base import PALABase
 from .saga_base import SAGABase
 from .uaga_base import UAGABase
+from .diffgda_base import DiffGDABase
+from .graphrta_base import GraphRTABase
+from .dft_base import DFTBase
+from .graphinflu_base import GraphInfluBase
 
 __all__ = [
     "CachedGCNConv",
@@ -63,4 +67,8 @@ __all__ = [
     "PALABase",
     "SAGABase",
     "UAGABase",
+    "DiffGDABase",
+    "GraphRTABase",
+    "DFTBase",
+    "GraphInfluBase",
 ]
