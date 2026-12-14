@@ -40,6 +40,10 @@ nav:
       - nn/PALABase.md
       - nn/SAGABase.md
       - nn/UAGABase.md
+      - nn/DiffGDABase.md
+      - nn/GraphRTABase.md
+      - nn/DFTBase.md
+      - nn/GraphInfluBase.md
     - pygda.models:
       - models/BaseGDA.md
       - models/GNN.md
@@ -71,6 +75,10 @@ nav:
       - models/PALA.md
       - models/SAGA.md
       - models/UAGA.md
+      - models/DiffGDA.md
+      - models/GraphRTA.md
+      - models/DFT.md
+      - models/GraphInflu.md
     - pygda.datasets: 
       - datasets/Airport.md
       - datasets/Arxiv.md
