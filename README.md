@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/pygda-team/pygda/issues)
 
+[Installation](https://github.com/pygda-team/pygda#installation) · [Quick Start](https://github.com/pygda-team/pygda#quick-start) · [Documentation](https://pygda.readthedocs.io/en/stable/) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2024/file/a2c548b2ed3141400d86a235eaa6fad0-Paper-Datasets_and_Benchmarks_Track.pdf) · [简体中文](README_CN.md)
+
 PyGDA is a **Python library** for **Graph Domain Adaptation** built upon [PyTorch](https://pytorch.org/) and [PyG](https://pytorch-geometric.readthedocs.io/en/latest/) to easily train graph domain adaptation models in a [sklearn](https://scikit-learn.org/stable/) style. PyGDA includes **20+** graph domain adaptation models. See examples with PyGDA below!
 
 **Graph Domain Adaptation Using PyGDA with 5 Lines of Code**
@@ -27,11 +29,9 @@ logits, labels = model.predict(target_data)
 * **Seamlessly integrated data processing with PyG, ensuring full compatibility with PyG data structures.**
 
 ## :loudspeaker: What's New?
-**[12/2026]**. We have added support for four graph domain adaptation models.
-- 4 recent models including `Dft` , `DiffGDA` , `GraphInflu` and `GraphRTA` are supported.
+**[12/2026]** Added support for `GraphInflu`, `GraphRTA`, `DiffGDA`, and `DFT`.
 
-**[11/2026]**. We have added source-code support for five graph domain adaptation models.
-- 5 recent models including `ADAlign` , `ImGDA` , `SAGA` , `UAGA` and `PALA` are supported.
+**[11/2026]** Added source-code support for `UAGA`, `PALA`, `ImGDA`, `ADAlign`, and `SAGA`.
 
 **[08/2025]**. We have added support for very recent graph domain adaptation models.
 - 2 recent models including `TDSS` and `DGSDA` are supported.
@@ -146,21 +146,22 @@ In addition to the easy application of existing GDA models, PyGDA makes it simpl
 | 19     | [Structure Enhanced Prototypical Alignment for Unsupervised Cross-Domain Node Classification](https://www.sciencedirect.com/science/article/abs/pii/S0893608024003204)      |   SEPA   |   NN 2024    |
 | 20     | [Source Free Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2112.00955)      |   SOGA   |   WSDM 2024    |
 | 21     | [Collaborate to Adapt: Source-Free Graph Domain Adaptation via Bi-directional Adaptation](https://dl.acm.org/doi/10.1145/3589334.3645507)      |   GraphCTA   |   WWW 2024    |
-| 22     | [Smoothness Really Matters: A Simple Yet Effective Approach for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2412.11654)      |   TDSS   |   AAAI 2025    |
-| 23     | [Aggregate to Adapt: Node-Centric Aggregation for Multi-Source-Free Graph Domain Adaptation](https://arxiv.org/pdf/2502.03033)      |   GraphATA   |   WWW 2025    |
-| 24     | [Disentangled Graph Spectral Domain Adaptation](https://openreview.net/forum?id=846O8wcn8K)      |   DGSDA   |   ICML 2025    |
-| 25     | [Open-Set Cross-Network Node Classification via Unknown-Excluded Adversarial Graph Domain Alignment](https://ojs.aaai.org/index.php/AAAI/article/view/34247) | UAGA | AAAI 2025 |
-| 26     | [PALA: Class-imbalanced Graph Domain Adaptation via Prototype-anchored Learning and Alignment](https://www.ijcai.org/proceedings/2025/356) | PALA | IJCAI 2025 |
-| 27     | [Dual Prototype-Enhanced Contrastive Framework for Class-Imbalanced Graph Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/455b24e256981fb97f7a650993c35c98-Abstract-Conference.html) | ImGDA | NeurIPS 2025 |
-| 28     | [Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation](https://openreview.net/forum?id=E22I6z7qFy) | ADAlign | ICLR 2026 |
-| 29     | [SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation](https://openreview.net/forum?id=hC9Ny8iMLi) | SAGA | ICLR 2026 |
-| 30 | [Grasp the Key Takeaways from Source Domain for Few Shot Graph Domain Adaptation](https://dl.acm.org/doi/10.1145/3696410.3714743) | GraphInflu | WWW 2025 |
-| 31 | [Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d3525bc60ba1adc72336c0392d3d902-Abstract-Conference.html) | GraphRTA | NeurIPS 2025 |
+| 22 | [Smoothness Really Matters: A Simple Yet Effective Approach for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2412.11654) | TDSS | AAAI 2025 |
+| 23 | [Open-Set Cross-Network Node Classification via Unknown-Excluded Adversarial Graph Domain Alignment](https://ojs.aaai.org/index.php/AAAI/article/view/34247) | UAGA | AAAI 2025 |
+| 24 | [Aggregate to Adapt: Node-Centric Aggregation for Multi-Source-Free Graph Domain Adaptation](https://arxiv.org/pdf/2502.03033) | GraphATA | WWW 2025 |
+| 25 | [Grasp the Key Takeaways from Source Domain for Few Shot Graph Domain Adaptation](https://dl.acm.org/doi/10.1145/3696410.3714743) | GraphInflu | WWW 2025 |
+| 26 | [Disentangled Graph Spectral Domain Adaptation](https://openreview.net/forum?id=846O8wcn8K) | DGSDA | ICML 2025 |
+| 27 | [PALA: Class-imbalanced Graph Domain Adaptation via Prototype-anchored Learning and Alignment](https://www.ijcai.org/proceedings/2025/356) | PALA | IJCAI 2025 |
+| 28 | [Dual Prototype-Enhanced Contrastive Framework for Class-Imbalanced Graph Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/455b24e256981fb97f7a650993c35c98-Abstract-Conference.html) | ImGDA | NeurIPS 2025 |
+| 29 | [Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d3525bc60ba1adc72336c0392d3d902-Abstract-Conference.html) | GraphRTA | NeurIPS 2025 |
+| 30 | [Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation](https://openreview.net/forum?id=E22I6z7qFy) | ADAlign | ICLR 2026 |
+| 31 | [SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation](https://openreview.net/forum?id=hC9Ny8iMLi) | SAGA | ICLR 2026 |
 | 32 | [Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation](https://openreview.net/forum?id=2v7k6Lv4ZU) | DiffGDA | ICLR 2026 |
 | 33 | [Enhancing Node-Level Graph Domain Adaptation by Alleviating Local Dependency](https://dl.acm.org/doi/10.1145/3770854.3780221) | DFT | KDD 2026 |
+
 ## Cite
 
-If you compare with, build on, or use aspects of PyGDA, please consider citing "[Revisiting, Benchmarking and Understanding Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2407.11052)":
+If you find PyGDA useful for your research or development, please consider citing [Revisiting, Benchmarking and Understanding Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2407.11052).
 
 ```
 @inproceedings{liu2024revisiting,
@@ -172,4 +173,8 @@ url={https://openreview.net/forum?id=ZsyFwzuDzD}
 }
 ```
 
+## Development Team & Acknowledgements
 
+This benchmark was originally initiated and developed by [Meihan](https://scholar.google.com/citations?user=9Unkk7gAAAAJ&hl=en) during her Ph.D. studies at Zhejiang University. It has since been further developed, extended, and maintained with significant contributions from [Dezhi Yang](https://github.com/SHEEP07810), an undergraduate student at China University of Mining and Technology.
+
+We gratefully acknowledge the efforts of all contributors who have helped advance and improve this project.
