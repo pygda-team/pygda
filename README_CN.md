@@ -1,11 +1,34 @@
-![PyGDA](docs/pygda_logo.png)
------
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/pygda_tunan_dark.svg" />
+    <img src="docs/pygda_tunan.png" alt="PyGDA · 图南" width="480" />
+  </picture>
+</p>
+
+---
+
+# PyGDA · 图南
+
+**面向图域适应的 Python 库**
+
+*“背负青天而莫之夭阏者，而后乃今将图南。”*<br />
+*——庄子《逍遥游》*
+
+*“With the blue sky on its back and nothing standing in its way, the Peng sets its course for the South.”*<br />
+*— Zhuangzi, Free and Easy Wandering*
+
 [![PyPI 版本](https://img.shields.io/pypi/v/pygda?style=flat)](https://pypi.org/project/pygda/)
 [![文档构建状态](https://readthedocs.org/projects/pygda/badge/?version=stable)](https://pygda.readthedocs.io/en/stable/?badge=stable)
 [![MIT 许可证](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![欢迎贡献](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/pygda-team/pygda/issues)
 
 [安装](#安装) · [快速开始](#快速开始) · [项目文档](https://pygda.readthedocs.io/en/stable/) · [论文](https://proceedings.neurips.cc/paper_files/paper/2024/file/a2c548b2ed3141400d86a235eaa6fad0-Paper-Datasets_and_Benchmarks_Track.pdf) · [English](README.md)
+
+**为什么叫“图南”？**
+
+PyGDA 的中文名“图南”取自庄子《逍遥游》。文中的大鹏从北冥振翅而起，飞往南冥。
+
+“图南”中的“图”恰好也是 *graph* 的中文译名。正如大鹏跨越南北，PyGDA 也希望连接不同的图域，让知识从一个图域迁移到另一个图域。
 
 PyGDA 是一个基于 [PyTorch](https://pytorch.org/) 和 [PyG](https://pytorch-geometric.readthedocs.io/en/latest/) 的**图域适应 Python 库**。它提供 [scikit-learn](https://scikit-learn.org/stable/) 风格的接口，便于训练图域适应模型。PyGDA 支持 **20 多种**图域适应模型，下面以 A2GNN 为例。
 

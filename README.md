@@ -1,11 +1,34 @@
-![](docs/pygda_logo.png)
------
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/pygda_tunan_dark.svg" />
+    <img src="docs/pygda_tunan.png" alt="PyGDA · 图南" width="480" />
+  </picture>
+</p>
+
+---
+
+# PyGDA · 图南
+
+**A Python Library for Graph Domain Adaptation**
+
+*“背负青天而莫之夭阏者，而后乃今将图南。”*<br />
+*——庄子《逍遥游》*
+
+*“With the blue sky on its back and nothing standing in its way, the Peng sets its course for the South.”*<br />
+*— Zhuangzi, Free and Easy Wandering*
+
 [![PyPI - Version](https://img.shields.io/pypi/v/pygda?style=flat)](https://pypi.org/project/pygda/)
 [![Documentation Status](https://readthedocs.org/projects/pygda/badge/?version=stable)](https://pygda.readthedocs.io/en/stable/?badge=stable)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/pygda-team/pygda/issues)
 
 [Installation](https://github.com/pygda-team/pygda#installation) · [Quick Start](https://github.com/pygda-team/pygda#quick-start) · [Documentation](https://pygda.readthedocs.io/en/stable/) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2024/file/a2c548b2ed3141400d86a235eaa6fad0-Paper-Datasets_and_Benchmarks_Track.pdf) · [简体中文](README_CN.md)
+
+**Why Tunan?**
+
+The Chinese name of PyGDA, *Tunan* (图南), is inspired by Zhuangzi's *Free and Easy Wandering*, in which the mythical Peng bird embarks on a journey from the Northern Sea to the Southern Sea.
+
+The character *Tu* (图) also means “graph” in Chinese. Just as the Peng traverses distant realms, PyGDA seeks to bridge different graph domains and enable knowledge transfer across them.
 
 PyGDA is a **Python library** for **Graph Domain Adaptation** built upon [PyTorch](https://pytorch.org/) and [PyG](https://pytorch-geometric.readthedocs.io/en/latest/) to easily train graph domain adaptation models in a [sklearn](https://scikit-learn.org/stable/) style. PyGDA includes **20+** graph domain adaptation models. See examples with PyGDA below!
 
