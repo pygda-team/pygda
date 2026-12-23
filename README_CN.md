@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-### PyGDA · 图南
+# PyGDA · 图南
 
 **面向图域适应的 Python 库**
 

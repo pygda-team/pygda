@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-### PyGDA · 图南
+# PyGDA · 图南
 
 **A Python Library for Graph Domain Adaptation**
 
