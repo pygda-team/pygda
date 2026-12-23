@@ -5,9 +5,7 @@
   </picture>
 </p>
 
----
-
-# PyGDA · 图南
+### PyGDA · 图南
 
 **面向图域适应的 Python 库**
 
@@ -52,6 +50,8 @@ logits, labels = model.predict(target_data)
 * **数据处理与 PyG 集成，兼容 PyG 数据结构。**
 
 ## :loudspeaker: 最新更新
+**[2026 年 12 月]** 新增对 LGSA（跨尺度图域适应）、UGDACal（节点级置信度校准）和 GAGT（渐进式对抗图迁移）的支持。
+
 **[2026 年 12 月]** 新增对 `GraphInflu`、`GraphRTA`、`DiffGDA` 和 `DFT` 的支持。
 
 **[2026 年 11 月]** 新增 `UAGA`、`PALA`、`ImGDA`、`ADAlign` 和 `SAGA` 的源码实现。
@@ -181,6 +181,9 @@ PyGDA 支持直接使用已有的图域适应模型，也提供了实现自定�
 | 31 | [SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation](https://openreview.net/forum?id=hC9Ny8iMLi) | SAGA | ICLR 2026 |
 | 32 | [Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation](https://openreview.net/forum?id=2v7k6Lv4ZU) | DiffGDA | ICLR 2026 |
 | 33 | [Enhancing Node-Level Graph Domain Adaptation by Alleviating Local Dependency](https://dl.acm.org/doi/10.1145/3770854.3780221) | DFT | KDD 2026 |
+| 34 | [UGDACal: Nodewise Calibrator for Unsupervised Graph Domain Adaptation](https://doi.org/10.1145/3799682.3840741) | UGDACal | CIKM 2026 |
+| 35 | [Gradual Adversarial Graph Transfer: Stabilizing Alignment with Dual Transitional Domains](https://doi.org/10.1145/3799682.3840648) | GAGT | CIKM 2026 |
+| 36 | [From Small to Large: Cross-Scale Graph Domain Adaptation via Local-Global Structural Alignment](https://openreview.net/forum?id=Sb0yr9VOw6) | LGSA | NeurIPS 2026 |
 
 ## 引用
 
@@ -198,6 +201,6 @@ url={https://openreview.net/forum?id=ZsyFwzuDzD}
 
 ## 开发团队与致谢
 
-该基准由 [Meihan](https://scholar.google.com/citations?user=9Unkk7gAAAAJ&hl=en) 在浙江大学攻读博士学位期间发起并开发。此后，中国矿业大学本科生 [Dezhi Yang](https://github.com/SHEEP07810) 为项目的后续开发、扩展和维护作出了重要贡献。
+该基准由 [Meihan](https://scholar.google.com/citations?user=9Unkk7gAAAAJ&hl=en) 在浙江大学攻读博士学位期间发起并开发。此后，中国矿业大学本科生 [Dezhi Yang](https://github.com/dezhi-research) 为项目的后续开发、扩展和维护作出了重要贡献。
 
 感谢所有推动项目发展、帮助改进 PyGDA 的贡献者。

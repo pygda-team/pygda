@@ -32,6 +32,9 @@ from .diffgda import DiffGDA
 from .graphrta import GraphRTA
 from .dft import DFT
 from .graphinflu import GraphInflu
+from .lgsa import LGSA
+from .ugdacal import UGDACal
+from .gagt import GAGT
 
 __all__ = [
     "BaseGDA",
@@ -68,4 +71,7 @@ __all__ = [
     "GraphRTA",
     "DFT",
     "GraphInflu",
+    "LGSA",
+    "UGDACal",
+    "GAGT",
 ]
