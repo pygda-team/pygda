@@ -5,12 +5,7 @@
   </picture>
 </p>
 
-<h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/pygda_tunan_title_dark.svg" />
-    <img src="docs/pygda_tunan_title.svg" alt="PyGDA · 图南" width="240" />
-  </picture>
-</h3>
+### PyGDA · 图南
 
 **A Python Library for Graph Domain Adaptation**
 
