@@ -44,6 +44,9 @@ nav:
       - nn/GraphRTABase.md
       - nn/DFTBase.md
       - nn/GraphInfluBase.md
+      - nn/LGSABase.md
+      - nn/UGDACalBase.md
+      - nn/GAGTBase.md
     - pygda.models:
       - models/BaseGDA.md
       - models/GNN.md
@@ -79,6 +82,9 @@ nav:
       - models/GraphRTA.md
       - models/DFT.md
       - models/GraphInflu.md
+      - models/LGSA.md
+      - models/UGDACal.md
+      - models/GAGT.md
     - pygda.datasets: 
       - datasets/Airport.md
       - datasets/Arxiv.md

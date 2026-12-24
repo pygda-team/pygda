@@ -33,6 +33,9 @@ from .diffgda_base import DiffGDABase
 from .graphrta_base import GraphRTABase
 from .dft_base import DFTBase
 from .graphinflu_base import GraphInfluBase
+from .lgsa_base import LGSABase
+from .ugdacal_base import UGDACalBase
+from .gagt_base import GAGTBase
 
 __all__ = [
     "CachedGCNConv",
@@ -71,4 +74,7 @@ __all__ = [
     "GraphRTABase",
     "DFTBase",
     "GraphInfluBase",
+    "LGSABase",
+    "UGDACalBase",
+    "GAGTBase",
 ]

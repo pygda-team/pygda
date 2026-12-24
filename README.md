@@ -5,8 +5,6 @@
   </picture>
 </p>
 
----
-
 # PyGDA · 图南
 
 **A Python Library for Graph Domain Adaptation**
@@ -52,6 +50,8 @@ logits, labels = model.predict(target_data)
 * **Seamlessly integrated data processing with PyG, ensuring full compatibility with PyG data structures.**
 
 ## :loudspeaker: What's New?
+**[12/2026]** Added support for LGSA (cross-scale graph domain adaptation), UGDACal (nodewise calibration), and GAGT (gradual adversarial graph transfer).
+
 **[12/2026]** Added support for `GraphInflu`, `GraphRTA`, `DiffGDA`, and `DFT`.
 
 **[11/2026]** Added source-code support for `UAGA`, `PALA`, `ImGDA`, `ADAlign`, and `SAGA`.
@@ -181,6 +181,9 @@ In addition to the easy application of existing GDA models, PyGDA makes it simpl
 | 31 | [SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation](https://openreview.net/forum?id=hC9Ny8iMLi) | SAGA | ICLR 2026 |
 | 32 | [Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation](https://openreview.net/forum?id=2v7k6Lv4ZU) | DiffGDA | ICLR 2026 |
 | 33 | [Enhancing Node-Level Graph Domain Adaptation by Alleviating Local Dependency](https://dl.acm.org/doi/10.1145/3770854.3780221) | DFT | KDD 2026 |
+| 34 | [UGDACal: Nodewise Calibrator for Unsupervised Graph Domain Adaptation](https://doi.org/10.1145/3799682.3840741) | UGDACal | CIKM 2026 |
+| 35 | [Gradual Adversarial Graph Transfer: Stabilizing Alignment with Dual Transitional Domains](https://doi.org/10.1145/3799682.3840648) | GAGT | CIKM 2026 |
+| 36 | [From Small to Large: Cross-Scale Graph Domain Adaptation via Local-Global Structural Alignment](https://openreview.net/forum?id=Sb0yr9VOw6) | LGSA | NeurIPS 2026 |
 
 ## Cite
 
@@ -198,6 +201,6 @@ url={https://openreview.net/forum?id=ZsyFwzuDzD}
 
 ## Development Team & Acknowledgements
 
-This benchmark was originally initiated and developed by [Meihan](https://scholar.google.com/citations?user=9Unkk7gAAAAJ&hl=en) during her Ph.D. studies at Zhejiang University. It has since been further developed, extended, and maintained with significant contributions from [Dezhi Yang](https://github.com/SHEEP07810), an undergraduate student at China University of Mining and Technology.
+This benchmark was originally initiated and developed by [Meihan](https://scholar.google.com/citations?user=9Unkk7gAAAAJ&hl=en) during her Ph.D. studies at Zhejiang University. It has since been further developed, extended, and maintained with significant contributions from [Dezhi Yang](https://github.com/dezhi-research), an undergraduate student at China University of Mining and Technology.
 
 We gratefully acknowledge the efforts of all contributors who have helped advance and improve this project.
